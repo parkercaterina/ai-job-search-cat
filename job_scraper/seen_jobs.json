@@ -2123,6 +2123,78 @@
       "fit": "low",
       "status": "excluded",
       "notes": "Confirmed EXPIRED via direct fetch ('Annoncen er udløbet!'). Viby J and Glostrup, Denmark."
+    },
+    "baringa-manager-senior-manager-power-market-advisory-nordics-baltics-4990787101": {
+      "title": "Manager / Senior Manager, Power Market Advisory - Nordics & Baltics",
+      "company": "Baringa",
+      "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/4990787101",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed live via direct fetch, active apply form, no closed notice (cached snapshot - verify current status on live Greenhouse listing). Copenhagen, Denmark - good location. EXCLUDED: Manager/Senior Manager title targeting 'exceptional leaders experienced in Nordic energy markets' with people-management/coaching and business-development/client-origination scope - well above candidate's 3 yrs. Also a pure energy-market economics/commercial/regulatory advisory role (Power and Low Carbon Solutions practice) with no geoscience/subsurface relevance - posting explicitly orients toward renewables/hydro/bioenergy/networks, not geology."
+    },
+    "orsted-head-of-geotech-foundation-design-gentofte-1361714257-filled": {
+      "title": "Head Of Geotech Foundation Design",
+      "company": "Ørsted",
+      "url": "https://applyforjob.orsted.com/job/Gentofte-Head-Of-Geotech-Foundation-Design/1361714257/",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed CLOSED via direct fetch - page states 'Sorry, this position has been filled.' Gentofte, Denmark. Would also have exceeded candidate's level regardless ('Head of' leadership title)."
+    },
+    "totalenergies-geoscientist-safer-wells-esbjerg-h1716304": {
+      "title": "Geoscientist - Safer wells through better data",
+      "company": "TotalEnergies Denmark",
+      "url": "https://www.jobindex.dk/jobannonce/h1716304/geoscientist-safer-wells-through-better-data",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed live via direct fetch (deadline shown as 3 Dec 2026 on the page itself, i.e. closing today; a separate search snippet showed 26-11-2026, already passed - inconsistent/likely already closed either way). Esbjerg, Jutland - outside Copenhagen/Sjælland target area. EXCLUDED: requires more than 6 years of relevant experience - well above candidate's 3 yrs (per lesson-learned #2). Degree accepts MSc in Petroleum Engineering, Geophysics, or Petroleum Geology - would be an acceptable degree match in principle, but experience gap and location rule it out."
+    },
+    "dmr-geolog-geoteknikafdeling-silkeborg-r14084308-expired": {
+      "title": "DMR søger geolog til geoteknikafdelingen i Silkeborg",
+      "company": "DMR (Dansk Miljørådgivning A/S)",
+      "url": "https://www.jobindex.dk/jobannonce/r14084308/dmr-soeger-geolog-til-geoteknikafdelingen-i-silkeborg",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed EXPIRED via direct fetch - 301-redirects to jobindexarkiv.dk archive. Silkeborg, Jutland - would also be outside Copenhagen/Sjælland target area had it been live."
+    },
+    "ramboll-gis-consultant-early-career-kobenhavn-744000111359288-expired": {
+      "title": "GIS Consultant (Early Career)",
+      "company": "Ramboll",
+      "url": "https://jobs.smartrecruiters.com/Ramboll3/744000111359288-gis-consultant-early-career-",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed EXPIRED via direct fetch ('This job has expired'). Hannemanns Allé 53, København S. Would otherwise have been a strong fit per search snippets - M.Sc. in Geoinformatics/Geography/Land Surveying/Data Science or similar, 0-5 yrs experience, ArcGIS Pro and/or QGIS (FME a plus) - good software and level match for candidate's QGIS skill and 3 yrs. Companion ramboll.com req URL (2f28b183-b2d5-4fda-d929-08dddf284ec4) now redirects to Ramboll's generic 1,006-listing careers search page, confirming the role is gone. Worth re-checking Ramboll's Copenhagen GIS/Data & Technologies postings in future runs in case a successor role is reposted."
+    },
+    "jobindex-gis-specialist-wind-industry-r12511047-archived": {
+      "title": "GIS Specialist (wind industry, Greater Copenhagen)",
+      "company": "Unknown (wind-industry employer, not resolved before archival)",
+      "url": "https://www.jobindex.dk/jobannonce/r12511047/gis-specialist",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed EXPIRED via direct fetch - 301-redirects to jobindexarkiv.dk archive. Per search snippet, was 2-3 office days/week in Greater Copenhagen, English-language - would otherwise have been worth checking."
+    },
+    "innargi-geoscientist-h478630-expired": {
+      "title": "Geoscientist for Innargi",
+      "company": "Innargi (Danish geothermal, A.P. Møller Holding-backed)",
+      "url": "https://www.jobindex.dk/jobannonce/478630/geoscientist-for-innargi",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Confirmed EXPIRED via direct fetch - 301-redirects to jobindexarkiv.dk archive. Stale posting referenced in an April 2023 thinkgeoenergy.com article alongside a since-also-expired 'Senior Geoscientist' req (h1356120). Innargi is a strong domain-fit company (Danish deep geothermal developer, subsurface-focused) worth re-checking directly on innargi.com/careers in future runs - their only current live Denmark postings found this run were Process Engineer and Electrical Engineer (non-geoscience, and Electrical Engineer explicitly states no visa/work-permit sponsorship)."
+    },
+    "vejdirektoratet-erfaren-geotekniker-fundering-hydrogeologi-skanderborg-3149700-unconfirmed": {
+      "title": "Erfaren specialist inden for geoteknik og fundering eller hydrogeologi og grundvandssænkning",
+      "company": "Vejdirektoratet (Danish Road Directorate)",
+      "url": "https://jobbank.dk/job/3149700/",
+      "first_seen": "2026-12-03",
+      "fit": "medium",
+      "status": "unconfirmed",
+      "notes": "jobbank.dk blocks direct fetch (HTTP 403 on repeated attempts, both /job/3149700/ and /en/job/3149700/) - could not independently confirm per verification rule, relying on search-engine snippets only. Per snippets: deadline 6 December 2026 (open as of this run), workplace Thomas Helsteds Vej 22, Skanderborg - Jutland, outside Copenhagen/Sjælland target area. Role explicitly accepts candidates with primary experience in EITHER geotechnics/foundations OR hydrogeology/groundwater lowering (not both) - good domain fit for candidate's CPT/geotechnical site-investigation background. 'Erfaren' (experienced) framing plausibly fits candidate's 3 yrs but no numeric year count found. Not reported as a confirmed live match this run - recommend a manual browser check of vejdirektoratet.dk or jobbank.dk directly if pursuing, given the short remaining window."
     }
   }
 }

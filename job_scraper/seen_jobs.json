@@ -2195,6 +2195,33 @@
       "fit": "medium",
       "status": "unconfirmed",
       "notes": "jobbank.dk blocks direct fetch (HTTP 403 on repeated attempts, both /job/3149700/ and /en/job/3149700/) - could not independently confirm per verification rule, relying on search-engine snippets only. Per snippets: deadline 6 December 2026 (open as of this run), workplace Thomas Helsteds Vej 22, Skanderborg - Jutland, outside Copenhagen/Sjælland target area. Role explicitly accepts candidates with primary experience in EITHER geotechnics/foundations OR hydrogeology/groundwater lowering (not both) - good domain fit for candidate's CPT/geotechnical site-investigation background. 'Erfaren' (experienced) framing plausibly fits candidate's 3 yrs but no numeric year count found. Not reported as a confirmed live match this run - recommend a manual browser check of vejdirektoratet.dk or jobbank.dk directly if pursuing, given the short remaining window."
+    },
+    "cowi-geotechnical-student-assistant-aalborg-jobbank-3169089": {
+      "title": "Geotechnical Student Assistance",
+      "company": "COWI",
+      "url": "https://jobbank.dk/en/job/3169089/cowi-as/geotechnical-student-assistance/",
+      "first_seen": "2026-12-08",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "jobbank.dk blocks direct fetch (HTTP 403/Cloudflare challenge) - could not independently confirm live status, relying on search-engine snippets only. Aalborg, Jutland - outside Copenhagen/Sjælland target area regardless. EXCLUDED on role-type grounds: this is a 'studentmedhjælper'-style student-assistant position (geotechnical calculations/documentation, lab support, processing ground-investigation data) aimed at current engineering students studying part-time alongside the job - candidate is a graduated professional with 3 yrs experience, not a current student, and such roles are structured as part-time, which conflicts with her hard constraint against part-time contracts. Not pursued further."
+    },
+    "sweco-boremedhjaelper-geotekniske-undersogelser-jobbank-3033812-expired": {
+      "title": "Boremedhjælper til geotekniske undersøgelser",
+      "company": "Sweco Danmark",
+      "url": "https://jobbank.dk/en/job/3033812/sweco-danmark-as/boremedhjaelper-til-geotekniske-undersogelser-sweco-denmark",
+      "first_seen": "2026-12-08",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "jobbank.dk blocks direct fetch (HTTP 403) - relying on search-engine snippets only, which show an application deadline of 12 July 2026 (now well expired as of today, 8 Dec 2026). Funen/Jutland-based drilling-rig helper role (manual drill-crew assistant, frequent overnight travel) - would also have been a weak fit on role-type grounds even if live: this is a manual-labour field technician position, not a geology/geoscience analytical role, and is outside the Copenhagen/Sjælland target area."
+    },
+    "dj-miljoe-geoteknik-no-openings-2026-12-08": {
+      "title": "N/A - checked DJ Miljø & Geoteknik P/S company page on Jobindex, no open job postings currently listed",
+      "company": "DJ Miljø & Geoteknik P/S",
+      "url": "https://www.jobindex.dk/virksomhed/39832/dj-miljoe-geoteknik-p-s",
+      "first_seen": "2026-12-08",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "New company surfaced this run via a geotekniker/geolog search. Direct fetch of the company's Jobindex profile page shows only company navigation (Om virksomheden, Evalueringer, Løn & regnskab, Annoncestatistik) with no job titles or listings - no current vacancies found. Worth a re-check in a future run."
     }
   }
 }

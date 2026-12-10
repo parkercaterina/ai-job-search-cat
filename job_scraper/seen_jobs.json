@@ -2222,6 +2222,42 @@
       "fit": "low",
       "status": "excluded",
       "notes": "New company surfaced this run via a geotekniker/geolog search. Direct fetch of the company's Jobindex profile page shows only company navigation (Om virksomheden, Evalueringer, Løn & regnskab, Annoncestatistik) with no job titles or listings - no current vacancies found. Worth a re-check in a future run."
+    },
+    "ramboll-seniorprojektleder-jord-grundvand-bygningsforurening-352690a1": {
+      "title": "Seniorprojektleder/seniorrådgiver til afdeling for jord-, grundvand og bygningsforurening (i hele Danmark)",
+      "company": "Ramboll",
+      "url": "https://www.ramboll.com/careers/352690a1-2de4-4626-e083-08df408a7229",
+      "first_seen": "2026-12-10",
+      "fit": "medium",
+      "status": "new",
+      "notes": "Confirmed LIVE via direct fetch (ref REF24551V) - deadline stated as 17 Dec 2026 but applications reviewed on a rolling basis, apply ASAP. Workplace options include Ørestad (Copenhagen) alongside Aalborg/Aarhus/Vejle/Odense/Esbjerg, hybrid possible - acceptable location. Degree requirement explicitly accepts 'geology, biology, environmental chemistry, or a related field' - direct degree match, no engineering-only barrier. No numeric years-of-experience floor stated (asks for 'solid experience' in environmental consulting/soil-groundwater contamination/project management) - BUT the title itself is 'Senior project manager/senior advisor', which per lesson-learned #2 signals a seniority bar above candidate's 3 yrs and she has not held a formal project-manager title (her Assistant Site Manager role is adjacent but not equivalent) - flag this gap and verify directly before applying. No SQL/Python/BI/PM-cert gap identified beyond the general PM-experience question. Rated medium (not high) pending that verification."
+    },
+    "niras-projektleder-seniorkonsulent-jord-grundvandsforurening-sjaelland-jobbank-3065090": {
+      "title": "Projektleder/seniorkonsulent til jord- og grundvandsforurening",
+      "company": "NIRAS A/S",
+      "url": "https://jobbank.dk/job/3065090/",
+      "first_seen": "2026-12-10",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "jobbank.dk blocked direct fetch (HTTP 403, persistent site-wide block). Per search snippet: Sjælland-relevant (contact is the department head for Sjælland), degree accepts 'geolog, ingeniør eller lignende' background - would be a good degree match. EXCLUDED on experience grounds: snippet explicitly states minimum 8 years' experience, ideally from consultancy - well above candidate's 3 yrs per lesson-learned #2."
+    },
+    "artelia-projektleder-fagleder-jord-grundvandsforurening-soborg-3077514-UPDATE": {
+      "title": "Projektleder/fagleder til Jord- og grundvandsforurening (clarifies already-logged jobbank 3077514, first_seen 2026-10-15)",
+      "company": "Artelia Group",
+      "url": "https://jobbank.dk/job/3077514/artelia-group/projektlederfagleder-til-jord-og-grundvandsforurening/",
+      "first_seen": "2026-12-10",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "Still jobbank.dk-blocked (403) for direct confirmation, but this run's search snippet newly reveals the explicit requirement: '5-10 års erfaring inden for jord, grundvand, miljøteknologi eller beslægtede områder' - well above candidate's 3 yrs per lesson-learned #2. Supersedes the prior 'unconfirmed/best-looking' assessment from 2026-10-15 - now excluded on experience grounds regardless of degree fit (Søborg, Greater Copenhagen)."
+    },
+    "jobsearch-dk-jobbank-dead-ids-batch-2026-12-10": {
+      "title": "Batch of jobsearch.dk/jobbank.dk result IDs checked this run - all dead/inactive or blocked with no new live content",
+      "company": "N/A (multiple: geograf/geolog category ID 1013858, bygningsingeniør Storkøbenhavn ID 950355, øvrige Copenhagen ID 3089116, GIS Specialist Søborg ID 2704697; Københavns Kommune GIS-konsulent/GIS-medarbejder pages both 404)",
+      "url": "https://jobsearch.dk/ ; https://jobbank.dk/ ; https://www.kk.dk/ledigestillinger",
+      "first_seen": "2026-12-10",
+      "fit": "low",
+      "status": "excluded",
+      "notes": "All four jobsearch.dk IDs returned 'Dette job er ikke længere aktivt' / 'findes ikke'. Both Københavns Kommune GIS-role URLs surfaced by search (GIS-konsulent Bynatur og Renhold; GIS-medarbejder Tilladelse til Vejændring) now 404 on kk.dk, and a scan of kk.dk's first page of 319 current postings found none matching GIS/geolog/geoteknik/miljø/jord/grundvand. Logged as a batch to avoid re-checking these stale/dead references in future runs. GEO's own careers listing page (geo.dk/karriere-i-geo/ledige-jobs/) returned HTTP 404 this run (previously 503 in prior runs) - still unreachable directly; Energinet's careers page (energinet.dk/job-og-karriere/ledige-job) also returned HTTP 404 this run. The previously-tracked live Wood Thilsted Geotechnical Engineer LinkedIn posting (4447524655, first_seen 2026-09-01) now returns HTTP 404 on direct fetch - likely closed after ~3 months rolling recruitment; Wood Thilsted's own careers page has no listings visible outside its BambooHR board (woodthilsted.bamboohr.com/careers), which is JS-rendered and did not return content via WebFetch."
     }
   }
 }
